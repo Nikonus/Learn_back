@@ -1,110 +1,41 @@
-# 🚀 Learn_back – Full Stack Development Workspace
+# Learn_back
 
-A full-stack development repository focused on building scalable backend systems with a modern React frontend.
+A collection of backend and full-stack learning projects. Each project folder is kept independent so its dependencies and setup can evolve without coupling unrelated exercises.
 
----
+## Repository layout
 
-## 📌 About This Repository
+- `back1/` — backend and frontend practice application
+- `ecommerse/` — ecommerce learning project
+- `hospital/` — hospital-management learning project
+- Root-level JavaScript files — small backend and API exercises
 
-**Learn_back** is a development workspace where I build, test, and evolve a real-world backend system connected to a modern **React + Tailwind** frontend.
+> This repository is a learning workspace, not a single deployable application. Some folders may have their own package manifests and setup instructions.
 
-This project is not just a demo — it is a growing development environment where new features, APIs, and integrations are continuously added as part of my learning and development journey.
+## Working with a project
 
-The main focus of this repository is the **backend architecture**, API design, database integration, and how a frontend communicates with a backend in real applications.
+1. Open the project folder you want to work on.
+2. Read its local README, if present.
+3. Install dependencies inside that project's directory using its package manager.
+4. Create a local `.env` file from the relevant example or setup notes.
+5. Run that project's scripts from the directory containing its `package.json`.
 
----
+For the original backend exercise:
 
-## 🧩 Tech Stack
+```bash
+cd back1/backend
+npm install
+npm start
+```
 
-### Frontend
-- React  
-- Tailwind CSS  
-- Vite  
+If a frontend folder is present for the selected project, install and run it separately using its own package scripts.
 
-### Backend
-- Node.js  
-- Express.js  
-- MongoDB  
-- Mongoose  
+## Repository hygiene
 
-### Tools & Packages
-- Express middleware  
-- MongoDB drivers  
-- Utility and helper packages  
-- Environment configuration  
+- Do not commit `node_modules/`, build output, logs, or local environment files.
+- Keep each project's lockfile beside its package manifest.
+- Add a project-level README when an exercise becomes independently runnable.
+- Never commit database credentials, API keys, or production secrets.
 
----
+## Status
 
-## 🏗 Project Structure
-
-ill define it when i end this repo
-
----
-
-## 🎯 Purpose of This Project
-
-This repository is used to:
-
-- Build REST APIs using Express  
-- Connect and manage data using MongoDB and Mongoose  
-- Implement backend business logic  
-- Connect backend APIs with a React frontend  
-- Test full-stack workflows  
-- Learn real-world backend and frontend integration  
-
-This is a development and learning repository that grows over time.
-
----
-
-## ⚙ How to Run Locally
-
-### Clone the repository
-git clone https://github.com/Nikonus/Learn_back.git  
-cd Learn_back  
-
-### Run Backend
-cd back1/backend  
-npm install  
-npm start  
-
-### Run Frontend
-cd ../frontend  
-npm install  
-npm run dev  
-
-Make sure MongoDB is running locally or using MongoDB Atlas.
-
----
-
-## 🔐 Environment Variables
-
-Create a `.env` file inside the backend folder:
-
-MONGO_URI=your_mongodb_connection_string  
-PORT=5000  
-
----
-
-## 📚 Development Focus
-
-This project helps in learning:
-
-- Backend API development  
-- Database integration  
-- Full-stack communication  
-- Authentication and routing  
-- Real-world project structure  
-
----
-
-## 📌 Status
-
-This repository is under active development.  
-New features and improvements will continue to be added.
-
----
-
-## 🙌 Author
-
-Nikhil Dubey  
-Learning full-stack development with a strong focus on backend engineering.
+This workspace is evolving as backend and full-stack concepts are practiced. Individual projects may be incomplete.
